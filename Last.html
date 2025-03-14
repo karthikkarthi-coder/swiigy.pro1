@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+
+        .one {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            /* background-color: pink; */
+        }
+
+        .one img {
+            max-width: 100%;
+            height: auto;
+            object-fit: cover;
+            width: 100%;
+            margin-top: -20%;
+            /* margin-left: -   5%; */
+          
+        }
+        .two{
+            margin-top:-15%;
+            margin-left:37%;
+            font-style: italic;
+            color: green;
+        }
+        .three{
+            margin-top:5%;    
+            margin-left:45%;
+            font-style: italic;
+            padding: 10px;
+            border-radius: 10px;
+            background-color: green;
+            cursor: pointer;
+        }
+        .three:hover{
+            box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+            background-color: chocolate;    
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="one">
+        <!-- <img  class="one" src="Sample.img" alt="Responsive Image" width="100%"> -->
+        <div>
+        <!-- <img src="Click" alt=""> -->
+         <img   class="one" src="Click1.img" alt="" width="100%">   
+         <h1 class="two">Order is placed</h1>
+        <a href="http://127.0.0.1:5500/First.html"> <button class="three">Continue</button></a>
+        </div>
+    </div>
+</body>
+</html>

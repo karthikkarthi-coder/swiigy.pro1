@@ -1,0 +1,24 @@
+.ch{
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top:8%;
+    width: 100%;
+    
+  /* width: 40%; */
+}
+.top{
+    margin-left:8%;
+    margin-top:2%;
+    font-size: xx-large;
+}
+.all{
+    margin-left:18%;
+    margin-top:3%;
+}
+.img{
+    border-radius: 10px;
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    transition: 0.3s;
+}

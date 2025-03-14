@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        body {
+            background-color: orangered;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+
+        .in {
+            margin-left: 38%;
+            margin-top: 100px;
+        }
+
+        .for {
+            position: absolute;
+            margin-top: -7%;
+            margin-left: -2px;
+            display: flex;
+        }
+
+        .foo {
+            position: absolute;
+            top: -10%;
+            left: 82%;
+            transform: translateX(-50%);
+            z-index: 1;
+        }
+
+        .form {
+            margin-left: 6%;
+            margin-top: 4%;
+            padding: 10px;
+            border-radius: 15px;
+            box-sizing: border-box;
+            box-shadow: 2px 2px 2px 2px black;
+            cursor: pointer;
+            background-color: silver;
+            z-index: 10;
+            position: relative;
+        }
+
+        .to {
+            margin-top: -70%;
+            margin-left: 37%;
+            background-color: rgb(209, 224, 239);
+            width: 20%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid black;
+        }
+
+        .form-controls {
+            border-radius: 15px;
+            box-sizing: border-box;
+            box-shadow: 2px 2px 2px 2px black;
+            border: none;
+            padding: 10px;
+            outline: none;
+            width: 100%; /* Full width for input fields */
+        }
+
+        .gre {
+            background-color: white;
+            color: white;
+            padding: 10px;
+            margin-left: 2%;
+            border-radius: 10px;
+        }
+
+        .form:hover {
+            cursor: pointer;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .form, .gre, .foo, .to {
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .in {
+                margin-left: 20%;
+            }
+
+            .form {
+                margin-left: 10%;
+                width: 80%;
+            }
+
+            .to {
+                width: 90%;
+                margin-left: 5%;
+                margin-top: 10%;
+            }
+
+            .foo {
+                display: none; /* Hide large image on mobile */
+            }
+
+            .for {
+                margin-top: 0;
+                margin-left: 0;
+                width: 50%;
+                display: block; /* Ensure it displays properly on smaller screens */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .in {
+                margin-left: 10%;
+            }
+
+            .form {
+                width: 90%;
+            }
+
+            .to {
+                width: 100%;
+                margin-left: 0;
+                margin-top: 20%;
+            }
+
+            .gre {
+                font-size: 14px; /* Make text smaller on   smaller screens */
+            }
+
+            .form-controls {
+                padding: 8px;
+            }
+
+            .foo {
+                display: none; /* Hide the other image on very small screens */
+            }
+
+            .for {
+                width: 70%; /* Make sure the form image fits */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div class="in flex">
+            <img class="gre" src="Swiggy logo-2.png" alt="">
+        </div>  
+        <div class="for">
+            <img class="for" src="Login.img" alt="">
+        </div>
+        <img class="foo" src="Login1.img" alt="">
+        
+        <div class="to">
+            <form id="loginForm" onsubmit="return validateForm(event)">
+                <label for="username">CREATE YOUR USERNAME*</label><br><br>
+                <input type="text" id="username" name="username" class="form-controls" placeholder="ENTER YOUR USERNAME" required><br><br>
+                
+                <label for="password">ENTER PASSWORD*</label><br><br>
+                <input type="password" id="password" name="password" class="form-controls" placeholder="PASSWORD" required><br><br>
+
+              <a href="http://127.0.0.1:5500/First.html"><button type="submit" class="form">LOGIN</button></a>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Validate form
+        function validateForm(event) {
+            event.preventDefault();
+
+            var username = document.getElementById("username").value;
+            var password = document.getElementById("password").value;
+
+            if (username === "karthi" && password === "12345") {
+                window.location.href = "First.html"; // Redirect to the next page
+            } else {
+                alert("Wrong username or password");
+            }
+        }
+    </script>
+</body>
+</html>

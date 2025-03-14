@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #B22222, #800080, #8B0000);
+        }
+
+        .of {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(to right, #FF5733, #FF8C00, #FFD700);   
+            margin-top: 5%;
+            width: 50%;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 5%;
+            border-radius: 10px;
+        }
+
+        form {
+            width: 100%;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        .form-control,
+        .fo,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        @media screen and (max-width: 768px) {
+            .of {
+                width: 80%;
+                padding: 10%;
+                margin-top: 20%;
+            }
+
+            button {
+                padding: 15px;
+            }
+        }
+
+        @media screen and (max-width: 502px) {
+            .of {
+                width: 90%;
+                padding: 10%;
+                margin-top: 20%;
+            }
+
+            button {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div class="of">
+            <form action="Last.html" method="POST">
+                <label for="name">Name</label><br>
+                <input type="text" id="name" name="name" class="form-control" required placeholder="Enter your name"><br><br>
+                
+                <label for="mobile">Mobile Number*</label><br>
+                <input type="number" id="mobile" name="mobile" class="form-control" required placeholder="Enter the mobile number"><br><br>
+                
+                <label for="role">You are a*</label><br>
+                <select id="role" name="role" class="fo">
+                    <option value="Customer">Customer</option>
+                    <option value="Captain">Captain</option>
+                </select><br><br>
+                
+                <label for="comment">Comment</label><br>
+                <textarea class="form-control" placeholder="Enter your comment" id="comment" rows="5" name="text" required></textarea><br><br>
+                
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+    <script>
+        const form = document.querySelector('form');
+        form.addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent default form submission
+            window.location.href = 'Last.html'; // Redirect to Finish.html after form submission
+        });
+    </script>
+    
+</body>
+</html>

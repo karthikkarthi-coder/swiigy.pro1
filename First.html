@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="First.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            margin-top: 2%;
+            margin-left: 2%;
+        }
+
+        .logo {
+            width: 48%;
+        }
+
+        .dropdown {
+            position: relative;
+            margin-left:-10%;
+        }
+
+        .dropdown .dropdown-toggle {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .of {
+            position: relative;
+            width:30%;
+            
+        }
+
+        .input {
+            position: absolute;
+            right: 17%;
+            top: 50%;
+            transform: translateY(-50%);
+    
+        }
+
+        .user {
+            color: black;
+            cursor: pointer;
+            margin-left:93%;
+            margin-top:-2%;
+        }
+        #fod{
+            margin-left:5%;
+        }
+        @media screen and (max-width: 1100px) {
+          .border{
+            border-width: 150px;
+          }
+          .ai{
+            display: flex;
+            flex-direction: column;
+            /* margin-bottom:-28%; */
+            /* background-color: pink; */
+            /* height: 1200vh; */
+            /* gap: 10%; */
+            /* margin-top:165%; */
+            margin-left:-125%;
+          }
+          .compa{
+            background-color: pink;
+            /* height: 1200vh; */
+            /* margin-bottom:-35%; */
+          }
+          .init{
+            background-color: pink;
+            height: 155vh;
+            /* margin-top:35%; */
+          }
+          .qi{
+            margin-top:25%;
+            margin-left:-25%;
+          }
+          .cont{
+            margin-top:55%;
+            margin-left: -55%;
+          }
+          .ava{
+            margin-top:105%;
+            margin-left:-55%;
+          }
+          .so{
+            margin-top:185%;
+            margin-left: -55%;
+          }
+        }
+        @media screen and (max-width: 1171px) {
+            .oh{
+                width: 95%;
+            }
+           
+        }
+        @media screen and (max-width: 941px) {
+            .ch{
+                margin-left:-4%;
+                gap: 10%;
+            }
+            /* .compa{
+                display: flex;
+                float:left;
+            }
+            .about{
+                
+                float: left;
+            } */
+            .cont{
+                float: left;
+            }
+            
+
+        }
+
+
+        @media screen and (max-width: 900px) {
+            .oh{
+                width: 55%;
+            }
+            .form-control{
+                width: 70%;
+            }
+            #fod{
+                width: 70%;
+            }
+            .ch{
+                float: left;
+                flex-direction: column;
+                margin-left: -30%;
+            }
+            .box{
+                width: 100%;
+            }
+            .pd{
+                margin-left: -24%;
+            }
+          
+                
+                
+        }
+
+
+        @media screen and (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .logo {
+                width: 60%;
+                margin-bottom: 20px;
+            }
+
+            .user {
+                margin-top: 20px;
+                width: 100%;
+                text-align: center;
+                margin-left:-39%;
+            }
+
+            .dropdown {
+                margin-top: 10px;
+                margin-left:5%
+            }
+
+            .of {
+                width: 100%;
+                margin-top: 10px;
+                margin-left:-2%;
+            }
+            .oh{
+                width: 60%;
+            }
+            .form-control{
+                width: 70%;
+            }
+            #fod{
+                width: 70%;
+            }
+            .ch{
+                margin-left: -27%;
+            }
+            .pd{
+                margin-right: -34%;
+                width: 30%;
+            }
+           
+           
+        }
+
+        @media screen and (max-width: 480px) {
+            .logo {
+                width: 80%;
+                margin-bottom: 10px;
+            }
+
+            .input {
+                right: 5px;
+            }
+
+            .container {
+                padding: 0 10px;
+            }
+            .ch{
+            margin-left: -10%;
+            
+        }
+        .box{
+            width: 130%;
+        }
+        .pd{
+            width: 20%;
+        }
+        .ai{
+            display:block;
+        }
+        .cont{
+            margin-left:-67%;
+        }
+        .ava{
+            margin-left: -63%;
+        }
+        .so{
+            margin-left:-64%;
+        }
+        .init{
+            height: 115vh;
+        }
+    
+        }
+        .box{
+            margin-left:4%;
+            margin-top:3%;
+        }
+        .form-control{
+            width: 80%;
+        }
+        .fa-solid fa-user fa-2xl{
+            margin-left: -5%;
+        }
+        .img{
+            margin-left: 5%;
+        }
+        .ch{
+            margin-left: -2%;
+        }
+        .food{
+            margin-left:5%;
+            margin-top:5%;
+        }
+        .border{
+            width:90%;
+            height: 8   0vh;
+            border: 10px solid black;
+            border: 10px;
+            border-radius: 10px;
+            margin-left:5%;
+            margin-top:2%;
+        }
+        .why{
+            margin-top:2%;
+            margin-left: 4%;
+        }
+        .explore{
+            margin-left: 5%;
+            margin-top:4%;
+        }
+        .puli{
+            width:14%;
+            height:8vh;
+            border: 1px solid black;            
+            margin-left:10%;
+            margin-top: 2%; 
+            border-radius: 10px;
+
+        }
+        .pn{
+            margin-left:30%;
+            margin-top: -8%;
+        }
+        .pd{
+            margin-left:-5%;
+            margin-top: 8%;
+            /* padding: 10px ; */
+        }
+      
+      .ai{
+        margin-left:-5%;
+      }
+        
+       
+    </style>
+</head>
+<body>
+    <div class="whole">
+        <hr>
+        <div class="container">
+            <!-- Swiggy logo -->
+            <div>
+                <img class="logo" src="Swiggy logo-2.png" alt="Swiggy Logo">        
+            </div>
+
+            <!-- Location Setup Dropdown -->
+            <div class="dropdown">
+                <i class="fa-brands fa-telegram fa-2xl" style="color: #fc7474;"></i>
+                <b class="dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                    Setup your precise location 
+                </b>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="">Search for area, street name...</a></li>
+                    <hr>
+                    <li><a class="dropdown-item" href="">Locate me using GPS</a></li>
+                </ul>
+            </div>
+
+            <!-- Search Input -->
+            <div class="of">
+                <input type="text" class="form-control" placeholder="Search for Restaurant">
+            <div class="inps"> 
+                <!-- <i class="fa-solid fa-magnifying-glass fa-xl input"></i> -->
+                </div>
+            </div>
+        </div>
+
+        <!-- User Icon -->
+        <div class="user">
+            <i class="fa-solid fa-user fa-2xl"></i>
+        </div>
+        <hr>
+        <div class="box">
+            <div><img  class="oh" src="orderonline.img" alt=""></div>
+            <div><img class="oh" src="dineout.img" alt=""></div>
+           </div>
+           <!-- <script src="jquery"></script> -->
+           <script>
+            $(".box div:gt(0)").hide(); //0 na index value dollar simple use panum gt na athu function use panurom hide ethuku na o index nu sona first img iruakanum aprm iruka img hide aganum
+            setInterval(function(){ //function use panirukom
+                $('.box div:first-child') //itu first image enaku theriyanum
+                .fadeOut() //fade out na maraiyanum
+                .next() //aduthathu varanum
+                .fadeIn() //next image varanum
+                .end() //finish airum
+                .appendTo('.box');  //return start agaum
+            },3000); //3seconds ku athu varum
+     
+           </script>   
+    </div>  
+           <div id="fod">
+            <!-- <img src="./6ef07bda-b707-48ea-9b14-2594071593d1_Biryani.jpeg" alt="" width="11%"> -->
+             <img   src="BBBriyani.img" alt="" width="11%">
+            <!-- <img src="./6ef07bda-b707-48ea-9b14-2594071593d1_Chinese.avif" alt="" width="11%"> -->
+            <img src="South Indian.img" alt="" width="11%">
+            <!-- <img src="./6ef07bda-b707-48ea-9b14-2594071593d1_North Indian.avif" alt="" width="11%"> -->
+             <!-- <img src="br.img" alt="" width="11%">
+            <img src="./6ef07bda-b707-48ea-9b14-2594071593d1_Pizzas.avif" alt="" width="11%"> -->
+            <img src="DDosa.img" alt="" width="11%">
+            <!-- <img src="./8f508de7-e0ac-4ba8-b54d-def9db98959e_burger.avif" alt="" width="11%"> -->
+             <img src="BBurger.img" alt="" width="11%">
+            <!-- <img src="./8f508de7-e0ac-4ba8-b54d-def9db98959e_cake.avif" alt="" width="11%"> -->
+             <img src="Pastery.img" alt="" width="11%">
+            <!-- <img src="./8f508de7-e0ac-4ba8-b54d-def9db98959e_Salad-1.avif" alt="" width="11%"> -->
+             <img src="SShake.img" alt="" width="11%">
+            <!-- <img src="./8f508de7-e0ac-4ba8-b54d-def9db98959e_Shake.avif" alt="" width="11%"> -->
+             <img src="Pasta.img" alt="" width="11%">
+            <!-- <img src="./8f508de7-e0ac-4ba8-b54d-def9db98959e_cutlet.avif" alt="" width="11%"> -->
+             <img src="IIce.img" alt="" width="11%"> <br>
+            <!-- <img src="./6ef07bda-b707-48ea-9b14-2594071593d1_Dosa.avif" alt="" width="11%"> -->
+             <img src="Kebab.img" alt="" width="11%">
+            <!-- <img src="./8f508de7-e0ac-4ba8-b54d-def9db98959e_Parotta (1).avif" alt=""  width="11%" > -->
+             <img src="Noodels.img" alt="" width="11%">
+            <!-- <img src="./6ef07bda-b707-48ea-9b14-2594071593d1_Momos.avif" alt=""  width="11%"> -->
+             <img src="Cakes.img" alt="" width="11%">
+            <!-- <img src="./6ef07bda-b707-48ea-9b14-2594071593d1_Noodles.avif" alt="" width="11%"> -->
+             <img src="Chinese.img" alt="" width="11%">
+            <!-- <img src="./6ef07bda-b707-48ea-9b14-2594071593d1_Orange juice.jpeg" alt="" width="11%"> -->
+             <img src="Shawarma.img" alt="" width="11%">
+            <!-- <img src="./8f508de7-e0ac-4ba8-b54d-def9db98959e_chocolate icecream.avif" alt="" width="11%"> -->
+             <img src="Pure Veg.img" alt="" width="11%">
+            <!-- <img src="./8f508de7-e0ac-4ba8-b54d-def9db98959e_Pav Bhaji.avif" alt="" width="11%"> -->
+             <!-- <img src="pas.img" alt="" width="11%"> -->
+              <img src="Rolls.img" alt="" width="11%">
+              <img src="Parotta.img" alt="" width="11%">
+           </div>
+           <hr>
+           <br>
+           
+           <div>
+            <h3 class="top">
+            Top restaurant chains in chennai
+            </h3>
+           </div>
+
+            <div class="ch">
+                <div>
+             <a href="http://127.0.0.1:5500/Third.html"> <img class="img" src="ch.img" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Theobroma-....</h2> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <b> 15%OFF upto ?150</b> <br> <br> 
+                <span>
+                    Fast Food,Burgar,pastas <br>West Mambalam
+                </span>
+                </div>
+                </div>
+                <div>
+               <a href="http://127.0.0.1:5500/Geetham.html"><img  class="img" src="Itc.avif" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Geetham veg-....</h2> <br>
+                <span> <b>$150 OFF Above %299 </b></span> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i> <br>
+                <span>
+                    Burgar,American <br> Vadapalani
+                </span>
+                </div>
+                </div>
+                <div class="kfc">
+              <a href="http://127.0.0.1:5500/Anadha.html"><img   class="img" src="sa.avif" alt="" width="140%" height="230px"><br>     </a>
+                <div class="all">
+                <h4>
+                    <b> Ananda Bhavan-.... </b> <br>
+                </h4>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <span> <b>ITEMS AT $99 </b></span> <br> <br>
+                <span>
+                    4.3*22-25mins
+                </span> <br> <br>
+                <span>
+                    Burgar, Fast  Foo... <br> Annanagar
+                </span>
+                </div>
+               </div>
+            </div>
+
+
+            <div class="ch">
+                <div>
+              <a href="http://127.0.0.1:5500/Briyani.html"><img class="img" src="image copy.png" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Briyani-....</h2> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <b> 15%OFF upto ?150</b> <br> <br> 
+                <span>
+                    Fast Food,Burgar,pastas <br>West Mambalam
+                </span>
+                </div>
+                </div>
+                <div>
+              <a href="http://127.0.0.1:5500/Subway.html"><img  class="img" src="su.img" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Subway-....</h2> <br>
+                <span> <b>$150 OFF Above %299 </b></span> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i> <br>
+                <span>
+                    Burgar,American <br> Vadapalani
+                </span>
+                </div>
+                </div>
+                <div class="kfc">
+               <a href="http://127.0.0.1:5500/Kfc.html"><img   class="img" src="k.img" alt="" width="140%" height="230px"><br>     </a>
+                <div class="all">
+                <h4>
+                    <b> KFC-.... </b> <br>
+                </h4>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <span> <b>ITEMS AT $99 </b></span> <br> <br>
+                <span>
+                    4.3*22-25mins
+                </span> <br> <br>
+                <span>
+                    Burgar, Fast  Foo... <br> Annanagar
+                </span>
+                </div>
+               </div>
+            </div>
+
+            <div class="ch">
+                <div>
+              <a href="http://127.0.0.1:5500/Bhava.html"><img class="img" src="noodle" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Bhavyam veg-....</h2> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <b> 15%OFF upto ?150</b> <br> <br> 
+                <span>
+                    Fast Food,Burgar,pastas <br>West Mambalam
+                </span>
+                </div>
+                </div>
+                <div>
+              <a href="http://127.0.0.1:5500/Shree.html"> <img  class="img" src="cake" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Shree Mithai-....</h2> <br>
+                <span> <b>$150 OFF Above %299 </b></span> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i> <br>
+                <span>
+                    Burgar,American <br> Vadapalani
+                </span>
+                </div>
+                </div>
+                <div class="kfc">
+              <a href="http://127.0.0.1:5500/Noodle.html"> <img   class="img" src="image copy 2.png" alt="" width="140%" height="230px"><br>   </a>  
+                <div class="all">
+                <h4>
+                    <b> KFC-.... </b> <br>
+                </h4>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <span> <b>ITEMS AT $99 </b></span> <br> <br>
+                <span>
+                    4.3*22-25mins
+                </span> <br> <br>
+                <span>
+                    Burgar, Fast  Foo... <br> Annanagar
+                </span>
+                </div>
+               </div>
+            </div>
+
+
+
+            <div class="ch">
+                <div>
+               <a href="http://127.0.0.1:5500/Mojo.html"><img class="img" src="moja piz.jpeg" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Mojo-Pizza-....</h2> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <b> 15%OFF upto ?150</b> <br> <br> 
+                <span>
+                    Fast Food,Burgar,pastas <br>West Mambalam
+                </span>
+                </div>
+                </div>
+                <div>
+              <a href="http://127.0.0.1:5500/Arvi.html"> <img  class="img" src="fruit.jpeg" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Aruvi veg-....</h2> <br>
+                <span> <b>$150 OFF Above %299 </b></span> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i> <br>
+                <span>
+                    Burgar,American <br> Vadapalani
+                </span>
+                </div>
+                </div>
+                <div class="kfc">
+               <a href="http://127.0.0.1:5500/Panner.html"><img   class="img" src="pixes.img" alt="" width="140%" height="230px"><br> </a>   
+                <div class="all">
+                <h4>
+                    <b>panner pizza-.... </b> <br>
+                </h4>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <span> <b>ITEMS AT $99 </b></span> <br> <br>
+                <span>
+                    4.3*22-25mins
+                </span> <br> <br>
+                <span>
+                    Burgar, Fast  Foo... <br> Annanagar
+                </span>
+                </div>
+               </div>
+            </div>
+
+
+            
+            <div class="ch">
+                <div>
+              <a href="http://127.0.0.1:5500/Ora.html"><img class="img" src="ora" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>orange juice-....</h2> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <b> 15%OFF upto ?150</b> <br> <br> 
+                <span>
+                    Fast Food,Burgar,pastas <br>West Mambalam
+                </span>
+                </div>
+                </div>
+                <div>
+             <a href="http://127.0.0.1:5500/Bur.html"> <img  class="img" src="lem" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Chinese Burger-....</h2> <br>
+                <span> <b>$150 OFF Above %299 </b></span> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i> <br>
+                <span>
+                    Burgar,American <br> Vadapalani
+                </span>
+                </div>
+                </div>
+                <div class="kfc">
+                <a href="http://127.0.0.1:5500/Tan.html"><img   class="img" src="ka.img" alt="" width="140%" height="230px"><br></a>
+                <div class="all">
+                <h4>
+                    <b> Tandori -.... </b> <br>
+                </h4>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <span> <b>ITEMS AT $99 </b></span> <br> <br>
+                <span>
+                    4.3*22-25mins
+                </span> <br> <br>
+                <span>
+                    Burgar, Fast  Foo... <br> Annanagar
+                </span>
+                </div>
+               </div>
+            </div>
+
+
+
+
+            <div class="ch">
+                <div>
+              <a href="http://127.0.0.1:5500/Buck.html"> <img class="img" src="cup" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Bucket Briyani-....</h2> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <b> 15%OFF upto ?150</b> <br> <br> 
+                <span>
+                    Fast Food,Burgar,pastas <br>West Mambalam
+                </span>
+                </div>
+                </div>
+                <div>
+               <a href="http://127.0.0.1:5500/Masa.html"> <img  class="img" src="dossa.img" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Masala Dosa-....</h2> <br>
+                <span> <b>$150 OFF Above %299 </b></span> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i> <br>
+                <span>
+                    Burgar,American <br> Vadapalani
+                </span>
+                </div>
+                </div>
+                <div class="kfc">
+              <a href="http://127.0.0.1:5500/Rose.html"> <img   class="img" src="roll.img" alt="" width="140%" height="230px"><br>     </a>
+                <div class="all">
+                <h4>
+                    <b> Rose Milk-.... </b> <br>
+                </h4>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <span> <b>ITEMS AT $99 </b></span> <br> <br>
+                <span>
+                    4.3*22-25mins
+                </span> <br> <br>
+                <span>
+                    Burgar, Fast  Foo... <br> Annanagar
+                </span>
+                </div>
+               </div>
+            </div>
+
+
+
+
+            <div class="ch">
+                <div>
+             <a href="http://127.0.0.1:5500/Black.html"> <img class="img" src="ca" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Black Cake-....</h2> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <b> 15%OFF upto ?150</b> <br> <br> 
+                <span>
+                    Fast Food,Burgar,pastas <br>West Mambalam
+                </span>
+                </div>
+                </div>
+                <div>
+              <a href="http://127.0.0.1:5500/Mas.html">  <img  class="img" src="panneer.jpg" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Pan Masala-....</h2> <br>
+                <span> <b>$150 OFF Above %299 </b></span> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i> <br>
+                <span>
+                    Burgar,American <br> Vadapalani
+                </span>
+                </div>
+                </div>
+                <div class="kfc">
+             <a href="http://127.0.0.1:5500/Bl.html">   <img   class="img" src="fre.avif" alt="" width="140%" height="230px"><br>     </a>
+                <div class="all">
+                <h4>
+                    <b> Black Burger-.... </b> <br>
+                </h4>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <span> <b>ITEMS AT $99 </b></span> <br> <br>
+                <span>
+                    4.3*22-25mins
+                </span> <br> <br>
+                <span>
+                    Burgar, Fast  Foo... <br> Annanagar
+                </span>
+                </div>
+               </div>
+            </div>
+
+
+
+            <div class="ch">
+                <div>
+               <a href="http://127.0.0.1:5500/Kam.html"><img class="img" src="dud.img" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Kamachi veg-....</h2> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <b> 15%OFF upto ?150</b> <br> <br> 
+                <span>
+                    Fast Food,Burgar,pastas <br>West Mambalam
+                </span>
+                </div>
+                </div>
+                <div>
+               <a href="http://127.0.0.1:5500/Praw.html"><img  class="img" src="bar.jpeg" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Prawn-....</h2> <br>
+                <span> <b>$150 OFF Above %299 </b></span> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i> <br>
+                <span>
+                    Burgar,American <br> Vadapalani
+                </span>
+                </div>
+                </div>
+                <div class="kfc">
+               <a href="http://127.0.0.1:5500/Poro.html"><img   class="img" src="sna.jpeg" alt="" width="140%" height="230px"><br>    </a>
+                <div class="all">
+                <h4>
+                    <b> Parotto-.... </b> <br>
+                </h4>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <span> <b>ITEMS AT $99 </b></span> <br> <br>
+                <span>
+                    4.3*22-25mins
+                </span> <br> <br>
+                <span>
+                    Burgar, Fast  Foo... <br> Annanagar
+                </span>
+                </div>
+               </div>
+            </div>
+
+
+
+
+            <div class="ch">
+                <div>
+               <a href="http://127.0.0.1:5500/Cha.html"> <img class="img" src="cha" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Chayacos-....</h2> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <b> 15%OFF upto ?150</b> <br> <br> 
+                <span>
+                    Fast Food,Burgar,pastas <br>West Mambalam
+                </span>
+                </div>
+                </div>
+                <div>
+               <a href="http://127.0.0.1:5500/San.html"><img  class="img" src="cho" alt="" width="140%" height="230px"></a>
+                <div class="all">
+                <h2>Sanvich-....</h2> <br>
+                <span> <b>$150 OFF Above %299 </b></span> <br>
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i> <br>
+                <span>
+                    Burgar,American <br> Vadapalani
+                </span>
+                </div>
+                </div>
+                <div class="kfc">
+              <a href="http://127.0.0.1:5500/Dosa.html"><img   class="img" src="ddd" alt="" width="140%" height="230px"><br>     </a>
+                <div class="all">
+                <h4>
+                    <b> Dosa-.... </b> <br>
+                </h4>                       
+                <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+                <span> <b>ITEMS AT $99 </b></span> <br> <br>
+                <span>
+                    4.3*22-25mins
+                </span> <br> <br>
+                <span>
+                    Burgar, Fast  Foo... <br> Annanagar
+                </span>
+                </div>
+               </div>
+            </div>
+
+            <div>
+                <div class="food">
+                    <h3>Food Culture in Chennai</h3>
+                </div>
+                <div class="border">
+                    <div class="why">
+                   <b> Why Order Food Online in Chennai with Swiggy? </b> <br><br>
+                   Do you feel too exhausted to cook? Are you anticipating visitors? When you are too tired to cook, have unexpected guests, or are working late, ordering food online is
+                    the wisest step. Swiggy comes to your rescue to calm your hunger pangs in less than an hour. All you have to do is download food online from your
+                    favourite restaurant in Chennai. Just select whether you want to pay online or cash on delivery, relax on a comfortable sofa, and wait for some delectable. <br><br>
+
+           <b> Experiment food culture of Chennai with online food delivery </b> <br><br>
+           Even though Chennai was a latecomer to online food ordering, the trend is becoming more popular. Everything is now easily available online, and by using Swiggy,
+           you delivered right to your home. The most beneficial aspect of ordering food from Swiggy is the flawless procedure. You can place an order almost any time, from anywhere.
+           Saving you time, effort and money that would otherwise be spent driving to pick up a meal. This app also allows you to reorder your favourite orders,
+           simply and conveniently. Swiggy also provides appealing deals, discounts, and combo offers for the benefit of customers. When you plan to use the services of online
+           food ordering in Chennai, you will get a plethora of eating alternatives and browse numerous cuisines selected by qualified chefs and experts. <br> <br>
+           
+           
+          <b>  Experience the food culture of Chennai </b> <br><br>
+
+          If you relate Chennai to Idli and Dosa, you should brush up on your knowledge. Chennai, like other Indian cities, has a thriving culinary scene. Chennai, regarded as
+one of the world's best culinary destinations, has many more delicacies than those commonly associated with it. Its rich culture is reflected in its food. <br><br>
+
+    <!-- <b>FAQs: Q.
+    Why order from Swiggy?</b> <br><br>
+
+    A. After reading about all Chennai has to offer, you must be eager to enjoy the exquisite, mouth-watering flavours it serves. For that, you may order
+food online from Swiggy. -->
+
+
+
+           
+                </div>
+                </div>
+            </div>
+
+            <!-- <div>
+                <div class="explore">
+                    <h5>Explore Localities in and around Chennai
+                    </h5>
+                </div>
+                <div class="puli">
+                    <div class="pd">
+                   <span class="pn"> Pulikundram </span> <br><br>
+                   </div> 
+                </div>
+            </div> -->
+
+
+             <style>
+                .logi{
+                    width: 10%;
+                    margin-left:6%;
+                    margin-top:5%;
+                }
+                .tu{
+                    background-color:pink;
+                    margin-top:1%;
+                    width:100%;
+                    height: 50vh;
+                }
+                .limi{
+                    margin-left:6%;
+                    margin-top:10%;
+                    
+                }
+                .about{
+            display:flex;
+            flex-direction: column;
+        }
+        .cont{
+            display: flex;
+            flex-direction: column;
+        }
+        .ava{
+            display: flex;
+            flex-direction:column;
+        }
+        .ai{
+            display:block;
+            /* float: left; */
+            /* gap: 50%; */
+            margin-left:35%;
+            margin-top: -7%;
+            flex-direction:row;
+        }
+        .qi{
+            display:inline-flex;
+            flex-direction: row ;
+            gap: 30%;
+        }
+            </style>
+
+             <div class="init">
+                <div class="tu">
+                <div class="footer">
+                    <img   class="logi" src="Swiggy logo-2.png" alt="">
+                    <div>   
+                    <span class="limi">@2024Swiggy Limited</span>
+                    </div>
+                </div>
+                <div class="ai">
+                    <div class="qi">
+                <div class="compa">
+                    <h5>Company</h5>
+                    <div class="about">
+                    <span>About us</span> 
+                    <span>Swiggy Corporate</span>
+                    <span>Careers</span>
+                    <span>Team</span>
+                    <span>Swiggy one</span>
+                    </div>
+                    </div>
+                    <div class="cont">
+                    <h5>Contact US</h5>
+                    <span>Help&Support</span> 
+                    <span>Partner with us</span>
+                    <span>Ride with us</span>
+                    </div>
+                    <div class="ava">
+                    <h5>Available In:</h5>
+                    <span>Bangalore</span>
+                    <span>Gurgaon</span>
+                    <span>hyderabad</span>
+                    <span>Delhi</span>
+                    <span>Mumbai</span>
+                    <span>pune</span>
+                    </div>
+                    <div class="so">
+                        <h5>Social Links</h5>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-linkedin-in"></i>
+                        <i class="fa-brands fa-pinterest"></i>
+                        <!-- <i class="fa-brands fa-twitter"></i>    -->
+                    </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+ 
+
+           
+</body>
+</html>
