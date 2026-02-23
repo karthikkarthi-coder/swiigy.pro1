@@ -409,7 +409,7 @@
 
             <div class="ch">
                 <div>
-             <a href="http://127.0.0.1:5500/Third.html"> <img class="img" src="ch.img" alt="" width="140%" height="230px"></a>
+             <a href="http://127.0.0.1:5501/Third.html"> <img class="img" src="ch.img" alt="" width="140%" height="230px"></a>
                 <div class="all">
                 <h2>Theobroma-....</h2> <br>
                 <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
@@ -420,7 +420,7 @@
                 </div>
                 </div>
                 <div>
-               <a href="http://127.0.0.1:5500/Geetham.html"><img  class="img" src="Itc.avif" alt="" width="140%" height="230px"></a>
+               <a href="http://127.0.0.1:5501/Geetham.html"><img  class="img" src="Itc.avif" alt="" width="140%" height="230px"></a>
                 <div class="all">
                 <h2>Geetham veg-....</h2> <br>
                 <span> <b>$150 OFF Above %299 </b></span> <br>
@@ -431,7 +431,7 @@
                 </div>
                 </div>
                 <div class="kfc">
-              <a href="http://127.0.0.1:5500/Anadha.html"><img   class="img" src="sa.avif" alt="" width="140%" height="230px"><br>     </a>
+              <a href="http://127.0.0.1:5501/Anadha.html"><img   class="img" src="sa.avif" alt="" width="140%" height="230px"><br>     </a>
                 <div class="all">
                 <h4>
                     <b> Ananda Bhavan-.... </b> <br>
@@ -451,7 +451,7 @@
 
             <div class="ch">
                 <div>
-              <a href="http://127.0.0.1:5500/Briyani.html"><img class="img" src="image copy.png" alt="" width="140%" height="230px"></a>
+              <a  href="http://127.0.0.1:5501/Briyani.html  "><img class="img" src="image copy.png" alt="" width="140%" height="230px"></a>
                 <div class="all">
                 <h2>Briyani-....</h2> <br>
                 <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
@@ -462,7 +462,7 @@
                 </div>
                 </div>
                 <div>
-              <a href="http://127.0.0.1:5500/Subway.html"><img  class="img" src="su.img" alt="" width="140%" height="230px"></a>
+              <a href="http://127.0.0.1:5501/Subway.html"><img  class="img" src="su.img" alt="" width="140%" height="230px"></a>
                 <div class="all">
                 <h2>Subway-....</h2> <br>
                 <span> <b>$150 OFF Above %299 </b></span> <br>
@@ -473,7 +473,7 @@
                 </div>
                 </div>
                 <div class="kfc">
-               <a href="http://127.0.0.1:5500/Kfc.html"><img   class="img" src="k.img" alt="" width="140%" height="230px"><br>     </a>
+               <a href="http://127.0.0.1:5501/Kfc.html"><img   class="img" src="k.img" alt="" width="140%" height="230px"><br>     </a>
                 <div class="all">
                 <h4>
                     <b> KFC-.... </b> <br>
@@ -492,7 +492,7 @@
 
             <div class="ch">
                 <div>
-              <a href="http://127.0.0.1:5500/Bhava.html"><img class="img" src="noodle" alt="" width="140%" height="230px"></a>
+              <a href="http://127.0.0.1:5501/Bhava.html"><img class="img" src="noodle" alt="" width="140%" height="230px"></a>
                 <div class="all">
                 <h2>Bhavyam veg-....</h2> <br>
                 <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
@@ -501,9 +501,9 @@
                     Fast Food,Burgar,pastas <br>West Mambalam
                 </span>
                 </div>
-                </div>
+                </div>          
                 <div>
-              <a href="http://127.0.0.1:5500/Shree.html"> <img  class="img" src="cake" alt="" width="140%" height="230px"></a>
+              <a href="http://127.0.0.1:5501/Shree.html"> <img  class="img" src="cake" alt="" width="140%" height="230px"></a>
                 <div class="all">
                 <h2>Shree Mithai-....</h2> <br>
                 <span> <b>$150 OFF Above %299 </b></span> <br>
@@ -514,7 +514,7 @@
                 </div>
                 </div>
                 <div class="kfc">
-              <a href="http://127.0.0.1:5500/Noodle.html"> <img   class="img" src="image copy 2.png" alt="" width="140%" height="230px"><br>   </a>  
+              <a href="http://127.0.0.1:5501/Noodle.html"> <img   class="img" src="image copy 2.png" alt="" width="140%" height="230px"><br>   </a>  
                 <div class="all">
                 <h4>
                     <b> KFC-.... </b> <br>
@@ -531,7 +531,33 @@
                </div>
             </div>
 
+            <script>
+fetch("http://localhost:5000/api/restaurants")
+  .then((res) => res.json())
+  .then((data) => {
+    const container = document.querySelector(".ch");
+    container.innerHTML = ""; // clear old HTML
 
+    data.forEach((restaurant) => {
+      container.innerHTML += `
+        <div>
+          <a href="restaurant.html?id=${restaurant._id}">
+            <img class="img" src="${restaurant.image}" width="140%" height="230px" />
+          </a>
+          <div class="all">
+            <h2>${restaurant.name}</h2>
+            <i class="fa-solid fa-star" style="color: #63E6BE;"></i>
+            <b>${restaurant.offer}</b><br><br>
+            <span>${restaurant.category} <br> ${restaurant.location}</span>
+          </div>
+        </div>
+      `;
+    });
+  });
+</script>
+
+
+<!-- 
 
             <div class="ch">
                 <div>
@@ -936,4 +962,4 @@ food online from Swiggy. -->
 
            
 </body>
-</html>
+</html> -->

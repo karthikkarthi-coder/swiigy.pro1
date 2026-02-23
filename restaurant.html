@@ -1,0 +1,17 @@
+<script>
+const params = new URLSearchParams(window.location.search);
+const id = params.get("id");
+
+fetch(`http://localhost:5000/api/restaurants/${id}`)
+  .then(res => res.json())
+  .then(data => {
+    document.body.innerHTML += `
+      <h2>${data.name}</h2>
+      <img src="${data.image}" width="300">
+      <p>Location: ${data.location}</p>
+      <p>Offer: ${data.offer}</p>
+      <p>Category: ${data.category}</p>
+      <p>Rating: ${data.rating}</p>
+    `;
+  });
+</script>
